@@ -79,6 +79,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 Output
 # OUTPUT
 
+<img width="1600" height="848" alt="exp 2" src="https://github.com/user-attachments/assets/8090cd06-32a4-4906-8a1c-593c55c2bc30" />
 
  
 # Viva-Voce Questions
